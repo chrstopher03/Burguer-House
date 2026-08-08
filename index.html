@@ -514,6 +514,232 @@ transform:scale(1.03);
 .install-btn:active {
   transform: scale(0.95);
 }
+
+
+/*=========================================
+2° ANIVERSARIO BURGUER HOUSE
+=========================================*/
+
+.anniversary-modal{
+position:fixed;
+inset:0;
+display:none;
+justify-content:center;
+align-items:center;
+padding:20px;
+background:rgba(0,0,0,.88);
+backdrop-filter:blur(8px);
+z-index:999999;
+animation:fade .35s ease;
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+.anniversary-box{
+position:relative;
+width:100%;
+max-width:400px;
+background:linear-gradient(180deg,#ff9800,#ff5a00);
+border-radius:26px;
+padding:28px 22px;
+text-align:center;
+color:#fff;
+overflow:hidden;
+box-shadow:0 18px 45px rgba(255,90,0,.45);
+animation:popup .35s ease;
+}
+
+@keyframes popup{
+from{
+opacity:0;
+transform:scale(.85);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+
+/* Brillo decorativo */
+.anniversary-box::before{
+content:"";
+position:absolute;
+top:-90px;
+left:-70px;
+width:220px;
+height:220px;
+background:rgba(255,255,255,.15);
+border-radius:50%;
+}
+
+/* Botón cerrar */
+.close-anniversary{
+position:absolute;
+top:14px;
+right:14px;
+width:36px;
+height:36px;
+border:none;
+border-radius:50%;
+background:#fff;
+color:#ff5a00;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+transition:.2s;
+}
+
+.close-anniversary:hover{
+transform:rotate(90deg);
+}
+
+/* Emoji */
+.anniversary-fire{
+font-size:60px;
+margin-bottom:10px;
+animation:flotar 2.5s infinite;
+}
+
+@keyframes flotar{
+50%{
+transform:translateY(-8px);
+}
+}
+
+/* Títulos */
+.anniversary-box h1{
+margin:0;
+font-size:2rem;
+font-weight:800;
+}
+
+.anniversary-box h2{
+margin:8px 0 18px;
+font-size:1.2rem;
+color:#fff8d5;
+}
+
+.anniversary-box p{
+margin:0 0 18px;
+font-size:15px;
+line-height:1.6;
+}
+
+/* Caja promoción */
+.promo-box{
+margin-top:20px;
+background:#fff;
+color:#222;
+border-radius:18px;
+padding:18px;
+}
+
+.promo-box span{
+display:inline-block;
+padding:6px 14px;
+background:#ff5a00;
+color:#fff;
+border-radius:20px;
+font-size:13px;
+font-weight:bold;
+margin-bottom:12px;
+}
+
+.promo-box h3{
+margin:0;
+font-size:25px;
+color:#ff5a00;
+}
+
+.promo-box p{
+margin:10px 0;
+color:#444;
+}
+
+.burger{
+margin-top:12px;
+background:#ffe28b;
+padding:14px;
+border-radius:14px;
+font-size:20px;
+font-weight:bold;
+animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+50%{
+transform:scale(1.05);
+}
+}
+
+.promo-box small{
+display:block;
+margin-top:14px;
+color:#666;
+font-size:13px;
+}
+
+/* Botón */
+.anniversary-box button:last-child{
+margin-top:22px;
+width:100%;
+padding:15px;
+border:none;
+border-radius:14px;
+background:#111;
+color:#fff;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+transition:.25s;
+}
+
+.anniversary-box button:last-child:hover{
+background:#000;
+transform:translateY(-2px);
+}
+
+/* Celulares */
+@media(max-width:480px){
+
+.anniversary-box{
+max-width:340px;
+padding:24px 18px;
+}
+
+.anniversary-fire{
+font-size:50px;
+}
+
+.anniversary-box h1{
+font-size:28px;
+}
+
+.anniversary-box h2{
+font-size:18px;
+}
+
+.promo-box h3{
+font-size:21px;
+}
+
+.burger{
+font-size:18px;
+}
+
+}
+
+/* Pantallas grandes */
+@media(min-width:1024px){
+
+.anniversary-box{
+max-width:420px;
+}
+
+}
 </style>
 </head>
 
@@ -542,7 +768,57 @@ Cargando horario...
 <h3>Total: $<span id="total">0</span></h3>
 <button onclick="confirmar()">Confirmar</button>
 </div>
+<!--==================================
+2° ANIVERSARIO BURGUER HOUSE
+===================================-->
 
+<div id="anniversaryModal" class="anniversary-modal">
+
+    <div class="anniversary-box">
+
+        <button class="close-anniversary" onclick="cerrarAniversario()">
+            ✕
+        </button>
+
+        <div class="anniversary-fire">
+            🎉🍔🎉
+        </div>
+
+        <h1>¡2° ANIVERSARIO!</h1>
+
+        <h2>BURGUER HOUSE</h2>
+
+        <p>
+            Gracias por acompañarnos durante estos
+            <strong>2 increíbles años.</strong>
+        </p>
+
+        <div class="promo-box">
+
+            <span>🎁 PROMOCIÓN ESPECIAL</span>
+
+            <h3>Compra mínima de <b>C$160</b></h3>
+
+            <p>y recibe completamente GRATIS una</p>
+
+            <div class="burger">
+                🍔 CHEESE BURGUER
+            </div>
+
+            <small>
+                Promoción válida únicamente el
+                <b>8 de agosto.</b>
+            </small>
+
+        </div>
+
+        <button onclick="cerrarAniversario()">
+            ¡Quiero aprovechar la promoción!
+        </button>
+
+    </div>
+
+</div>
 <section class="hero">
 <div>
 <h1>EL MEJOR <span class="orange">SABOR</span></h1>
@@ -897,6 +1173,94 @@ function showUpdateButton(reg) {
     waitingSW.postMessage({ type: "SKIP_WAITING" });
   };
 }
+
+
+//==========================================
+// 2° ANIVERSARIO BURGUER HOUSE
+//==========================================
+
+function verificarAniversario() {
+
+    const hoy = new Date();
+
+    const dia = hoy.getDate();
+    const mes = hoy.getMonth() + 1;
+
+    // ====== PARA PROBAR ======
+    // Cambia "true" por (dia === 8 && mes === 8)
+    // cuando llegue el 8 de agosto.
+
+    if (true) {
+
+        const modal = document.getElementById("anniversaryModal");
+
+        if (!modal) return;
+
+        modal.style.display = "flex";
+
+    }
+
+}
+
+//==========================================
+// CERRAR MODAL
+//==========================================
+
+function cerrarAniversario() {
+
+    const modal = document.getElementById("anniversaryModal");
+
+    if (!modal) return;
+
+    modal.style.display = "none";
+
+}
+
+//==========================================
+// CERRAR TOCANDO EL FONDO
+//==========================================
+
+document.addEventListener("click", function(e){
+
+    const modal = document.getElementById("anniversaryModal");
+
+    if(!modal) return;
+
+    if(e.target === modal){
+
+        cerrarAniversario();
+
+    }
+
+});
+
+//==========================================
+// CERRAR CON ESC
+//==========================================
+
+document.addEventListener("keydown", function(e){
+
+    if(e.key === "Escape"){
+
+        cerrarAniversario();
+
+    }
+
+});
+
+//==========================================
+// MOSTRAR AL ABRIR LA APP
+//==========================================
+
+window.addEventListener("load", function(){
+
+    setTimeout(function(){
+
+        verificarAniversario();
+
+    }, 800);
+
+});
 </script>
 
 </body>
