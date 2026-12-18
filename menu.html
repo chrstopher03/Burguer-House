@@ -345,25 +345,497 @@ nav a:hover{
 color:#ff9800;
 }
 
+
+/* ===== BURGUER HOUSE · MENU PREMIUM ===== */
+:root{
+  --bg:#10100f;--surface:#191917;--surface2:#22221f;
+  --text:#f7f4ee;--muted:#aaa69e;--orange:#ff9d1b;
+  --orange2:#ff6b16;--line:rgba(255,255,255,.09);
+}
+html{background:var(--bg);color-scheme:dark;scroll-behavior:smooth}
+body{
+  background:var(--bg);color:var(--text);padding-bottom:100px;
+  background-image:radial-gradient(ellipse at 15% 0%,rgba(255,157,27,.08),transparent 34%);
+  font-family:'Poppins',sans-serif;
+}
+.topbar{
+  min-height:76px;padding:12px clamp(16px,5vw,76px);
+  display:flex;justify-content:space-between;align-items:center;gap:20px;
+  position:sticky;top:0;z-index:1000;background:rgba(16,16,15,.92);
+  backdrop-filter:blur(18px);border-bottom:1px solid var(--line);
+}
+.brand{display:flex;align-items:center;gap:11px;color:var(--text);text-decoration:none}
+.brand-mark{
+  width:43px;height:43px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--orange),var(--orange2));font-size:22px
+}
+.brand-copy{display:flex;flex-direction:column;gap:2px}
+.brand-copy strong{font-family:'Oswald',sans-serif;letter-spacing:1px;font-size:19px}
+.brand-copy small{font-size:9px;letter-spacing:1.1px;color:var(--muted)}
+.desktop-nav{display:flex;align-items:center;gap:27px}
+.desktop-nav a{color:var(--muted);text-decoration:none;font-size:12px;font-weight:700;transition:.2s}
+.desktop-nav a:hover,.desktop-nav a.current{color:var(--orange)}
+.cart-action{
+  display:flex;align-items:center;gap:9px;border:1px solid rgba(255,157,27,.35);
+  background:rgba(255,157,27,.09);color:var(--orange);border-radius:12px;
+  padding:11px 14px;font-size:12px;font-weight:800;cursor:pointer
+}
+.cart-action b{background:var(--orange);color:#17120b;border-radius:30px;min-width:21px;height:21px;display:grid;place-items:center;font-size:10px}
+.hero-title{
+  margin:24px clamp(14px,5vw,72px) 30px;height:clamp(190px,29vw,340px);
+  border:1px solid var(--line);border-radius:22px;overflow:hidden;
+  background:#151513;position:relative;box-shadow:0 18px 50px rgba(0,0,0,.22)
+}
+.hero-title:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.68),rgba(0,0,0,.08) 75%),linear-gradient(0deg,rgba(0,0,0,.45),transparent 55%);pointer-events:none}
+.hero-title img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center 48%;display:block}
+.hero-text{position:absolute;z-index:1;left:clamp(22px,5vw,65px);top:50%;transform:translateY(-50%);text-align:left;max-width:600px}
+.hero-text:before{content:"BURGUER HOUSE · SOMOTO";display:block;color:var(--orange);font-size:10px;font-weight:800;letter-spacing:2.5px;margin-bottom:10px}
+.hero-text h1{font-family:'Oswald',sans-serif;font-size:clamp(38px,6vw,68px);line-height:1;text-transform:uppercase;letter-spacing:.5px}
+.hero-text span{color:var(--orange)}
+.menu{padding:12px clamp(14px,5vw,72px) 38px;max-width:1500px;margin:auto}
+.title{text-align:left;padding:12px 0 22px}
+.title h1{font-family:'Oswald',sans-serif;font-size:clamp(28px,3.5vw,40px);text-transform:uppercase;letter-spacing:.3px}
+.title span{color:var(--orange)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px}
+.card{
+  min-width:0;background:linear-gradient(145deg,#1c1c19,#151513);
+  border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  display:flex;flex-direction:column;position:relative;
+  transition:transform .25s,border-color .25s,box-shadow .25s
+}
+.card:hover{transform:translateY(-5px);border-color:rgba(255,157,27,.35);box-shadow:0 16px 35px #0005}
+.card-image{height:220px;position:relative;overflow:hidden;background:linear-gradient(135deg,#29251e,#141311)}
+.card-image img{display:block;width:100%;height:100%;object-fit:cover;cursor:zoom-in;transition:transform .5s}
+.card:hover .card-image img{transform:scale(1.045)}
+.card-body{padding:17px 17px 10px;flex:1}
+.card h3{font-family:'Oswald',sans-serif;font-size:22px;line-height:1.15;text-transform:uppercase;letter-spacing:.2px}
+.card p{font-size:12px;line-height:1.65;color:var(--muted);margin:8px 0}
+.card .price{color:var(--orange);font-size:20px;font-weight:900;margin-top:9px}
+.card .add-btn{
+  width:calc(100% - 34px);margin:8px 17px 17px;padding:12px 14px;
+  border:0;border-radius:11px;background:linear-gradient(135deg,var(--orange),var(--orange2));
+  color:#17120b;font-size:12px;font-weight:900;cursor:pointer;transition:.2s
+}
+.card .add-btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.card .add-btn:active{transform:scale(.98)}
+.section-kicker{display:block;color:var(--muted);font-size:9px;font-weight:800;letter-spacing:1.7px;margin-bottom:6px}
+.menu .title:after{content:"";display:block;width:54px;height:3px;border-radius:4px;background:var(--orange);margin-top:12px}
+.bottom-nav{background:rgba(18,18,16,.96);backdrop-filter:blur(18px);border-top:1px solid var(--line)}
+.nav-item{color:#858078}.nav-item.active,.nav-item:hover{color:var(--orange)}
+.cart-badge{background:var(--orange);color:#17120b}
+.lightbox{background:rgba(0,0,0,.94);backdrop-filter:blur(10px)}
+.lightbox img{max-width:min(92vw,1100px);max-height:86vh;object-fit:contain;box-shadow:0 20px 60px #0009}
+.cart-overlay{position:fixed;inset:0;background:rgba(0,0,0,.58);backdrop-filter:blur(3px);z-index:1998;opacity:0;visibility:hidden;transition:.25s}
+.cart-overlay.show{opacity:1;visibility:visible}
+.cart-panel{
+  position:fixed;top:0;right:0;width:min(420px,92vw);height:100dvh;z-index:1999;
+  display:flex;flex-direction:column;padding:23px;background:#171715;
+  border-left:1px solid var(--line);box-shadow:-20px 0 60px #0008;
+  transform:translateX(105%);visibility:hidden;transition:transform .3s ease,visibility .3s
+}
+.cart-panel.open{transform:translateX(0);visibility:visible}
+.cart-panel-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.cart-panel-head h2{font-family:'Oswald',sans-serif;font-size:27px;text-transform:uppercase}
+.cart-close{width:37px;height:37px;border:1px solid var(--line);border-radius:10px;background:#252521;color:white;cursor:pointer}
+.cart-items{flex:1;overflow:auto;padding:14px 0}
+.cart-line{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.cart-line strong{font-size:13px}.cart-line small{display:block;color:var(--muted);font-size:11px;margin-top:4px}
+.cart-line b{color:var(--orange);font-size:13px;white-space:nowrap}
+.cart-empty{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--muted);gap:10px}
+.cart-empty i{font-size:35px;color:var(--orange)}.cart-empty strong{color:var(--text)}
+.cart-panel-foot{border-top:1px solid var(--line);padding-top:17px}
+.cart-total{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;margin-bottom:15px}
+.cart-total strong{color:var(--orange);font-size:20px}
+.checkout-link{display:flex;justify-content:center;align-items:center;gap:10px;padding:14px;border-radius:11px;background:linear-gradient(135deg,var(--orange),var(--orange2));color:#17120b;text-decoration:none;font-size:12px;font-weight:900}
+body.cart-open{overflow:hidden}
+@media(max-width:950px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.desktop-nav{gap:14px}}
+@media(max-width:680px){
+  body{padding-bottom:88px}
+  .topbar{min-height:66px;padding:9px 14px}.brand-mark{width:38px;height:38px}.brand-copy strong{font-size:16px}.brand-copy small{font-size:8px}
+  .desktop-nav{display:none}.cart-action{padding:9px 11px}.cart-action span{display:none}
+  .hero-title{margin:14px 12px 22px;height:185px;border-radius:16px}
+  .hero-title img{object-position:center}
+  .hero-text{left:20px}.hero-text h1{font-size:36px}
+  .menu{padding:8px 13px 28px}.title{padding:10px 2px 18px}.title h1{font-size:30px}
+  .cards{grid-template-columns:1fr;gap:13px}
+  .card{border-radius:15px}
+  .card-image{height:205px}
+  .card-body{padding:14px 15px 8px}
+  .card h3{font-size:21px}.card p{font-size:11px}
+  .card .add-btn{width:calc(100% - 30px);margin:7px 15px 15px;padding:12px}
+  .bottom-nav{height:68px}.cart-panel{padding:18px}
+}
+@media(min-width:681px) and (max-width:950px){.card-image{height:190px}}
+
+
+/* ===== TARJETAS HORIZONTALES EN MÓVIL · BURGUER HOUSE ===== */
+@media (max-width:680px){
+  .cards{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+  }
+
+  .card{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    gap:11px;
+    min-height:104px;
+    padding:10px;
+    border-radius:16px;
+    background:linear-gradient(110deg,#1b1b1b 0%,#121212 100%);
+    border:1px solid rgba(255,255,255,.10);
+    box-shadow:0 5px 16px rgba(0,0,0,.20);
+  }
+
+  .card-image{
+    width:82px;
+    height:82px;
+    min-width:82px;
+    flex:0 0 82px;
+    border-radius:12px;
+    overflow:hidden;
+  }
+
+  .card-image img{
+    width:100%;
+    height:100%;
+    display:block;
+    object-fit:cover;
+  }
+
+  .card-body{
+    min-width:0;
+    flex:1 1 auto;
+    padding:0;
+    align-self:center;
+  }
+
+  .card h3{
+    font-family:'Poppins',sans-serif;
+    font-size:13px;
+    line-height:1.25;
+    font-weight:800;
+    text-transform:none;
+    letter-spacing:0;
+    margin:0 0 4px;
+  }
+
+  .card p{
+    display:-webkit-box;
+    -webkit-box-orient:vertical;
+    -webkit-line-clamp:2;
+    overflow:hidden;
+    font-size:10px;
+    line-height:1.35;
+    color:#b9b9b9;
+    margin:0 0 5px;
+  }
+
+  .card .price{
+    color:#ffc04a;
+    font-size:15px;
+    line-height:1.2;
+    font-weight:900;
+    margin:4px 0 0;
+  }
+
+  .card .add-btn{
+    width:42px;
+    min-width:42px;
+    height:42px;
+    min-height:42px;
+    flex:0 0 42px;
+    display:grid;
+    place-items:center;
+    padding:0;
+    margin:0;
+    border:0;
+    border-radius:12px;
+    background:linear-gradient(135deg,#ffb21b,#ff8a00);
+    color:#17120b;
+    font-size:17px;
+    box-shadow:0 5px 14px rgba(255,145,0,.18);
+  }
+
+  .card .add-btn i{margin:0}
+  .card .add-btn:hover{transform:none}
+  .card .add-btn:active{transform:scale(.94)}
+  .menu{padding:8px 12px 24px}
+  .menu .title{padding:10px 2px 16px}
+  .menu .title h1{font-size:25px}
+
+  /* Centrar el título principal del menú en pantallas pequeñas */
+  .hero-title{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+  }
+  .hero-text{
+    left:50%;
+    right:auto;
+    top:50%;
+    width:calc(100% - 32px);
+    max-width:none;
+    transform:translate(-50%,-50%);
+    text-align:center;
+  }
+  .hero-text h1{
+    font-size:clamp(27px,7.5vw,36px);
+    line-height:1.12;
+    text-align:center;
+  }
+
+  /* Mostrar únicamente el símbolo + dentro del botón */
+  .card .add-btn{
+    font-size:0;
+  }
+  .card .add-btn i{
+    font-size:17px;
+  }
+}
+
+@media (max-width:360px){
+  .card{gap:8px;padding:8px}
+  .card-image{width:72px;height:72px;min-width:72px;flex-basis:72px}
+  .card h3{font-size:12px}
+  .card p{font-size:9px}
+  .card .add-btn{width:38px;min-width:38px;height:38px;min-height:38px;flex-basis:38px}
+}
+
+
+/* ===== AJUSTE DEFINITIVO: CENTRADO REAL DEL HERO EN MÓVIL ===== */
+@media screen and (max-width:680px){
+  .hero-title{
+    position:relative !important;
+    display:grid !important;
+    place-items:center !important;
+    text-align:center !important;
+    overflow:hidden !important;
+  }
+  .hero-title .hero-text{
+    position:absolute !important;
+    inset:0 !important;
+    width:100% !important;
+    max-width:none !important;
+    margin:0 !important;
+    padding:0 12px !important;
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:center !important;
+    justify-content:center !important;
+    text-align:center !important;
+    transform:none !important;
+    left:0 !important;
+    right:0 !important;
+    top:0 !important;
+    box-sizing:border-box !important;
+  }
+  .hero-title .hero-text:before{
+    text-align:center !important;
+    width:100% !important;
+    margin:0 0 10px !important;
+  }
+  .hero-title .hero-text h1{
+    width:100% !important;
+    margin:0 auto !important;
+    text-align:center !important;
+    font-size:clamp(26px,7.2vw,35px) !important;
+    line-height:1.12 !important;
+    white-space:normal !important;
+  }
+}
+
+
+/* ===== CENTRADO DEL TEXTO DEL BANNER EN MÓVIL ===== */
+@media (max-width:680px){
+  .hero-title{
+    position:relative !important;
+    overflow:hidden !important;
+  }
+  .hero-title > .hero-text{
+    position:absolute !important;
+    top:0 !important;
+    bottom:0 !important;
+    left:0 !important;
+    right:0 !important;
+    width:100% !important;
+    max-width:100% !important;
+    height:100% !important;
+    padding:0 14px !important;
+    margin:0 !important;
+    transform:none !important;
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:center !important;
+    justify-content:center !important;
+    text-align:center !important;
+    box-sizing:border-box !important;
+  }
+  .hero-title > .hero-text:before{
+    display:block !important;
+    width:100% !important;
+    text-align:center !important;
+    margin:0 0 10px !important;
+  }
+  .hero-title > .hero-text h1{
+    display:block !important;
+    width:100% !important;
+    max-width:100% !important;
+    margin:0 !important;
+    padding:0 !important;
+    text-align:center !important;
+    font-size:clamp(25px,7.2vw,34px) !important;
+    line-height:1.15 !important;
+    letter-spacing:0 !important;
+  }
+  .hero-title > .hero-text h1 span{
+    display:inline !important;
+  }
+  .hero-title > img{
+    font-size:0 !important;
+    color:transparent !important;
+  }
+}
+
+
+/* ===== CORRECCIÓN DEL MARGEN LATERAL DEL BANNER ===== */
+@media screen and (max-width:680px){
+  .hero-title{
+    width:calc(100% - 24px) !important;
+    max-width:calc(100% - 24px) !important;
+    margin-left:12px !important;
+    margin-right:12px !important;
+    box-sizing:border-box !important;
+  }
+}
+
+
+/* ===== MÁRGENES SIMÉTRICOS DEL BANNER EN PC Y MÓVIL ===== */
+.hero-title{
+  box-sizing:border-box !important;
+  width:auto !important;
+  margin-left:clamp(14px,5vw,72px) !important;
+  margin-right:clamp(14px,5vw,72px) !important;
+}
+@media screen and (max-width:680px){
+  .hero-title{
+    width:auto !important;
+    margin-left:12px !important;
+    margin-right:12px !important;
+  }
+}
+
+
+/* ===== IMAGEN COMPLETA DEL BANNER EN MÓVIL ===== */
+@media screen and (max-width:680px){
+  .hero-title{
+    height:auto !important;
+    min-height:0 !important;
+    aspect-ratio:16 / 9 !important;
+    background:#111 !important;
+  }
+  .hero-title > img{
+    position:absolute !important;
+    inset:0 !important;
+    width:100% !important;
+    height:100% !important;
+    max-width:100% !important;
+    max-height:100% !important;
+    object-fit:contain !important;
+    object-position:center center !important;
+  }
+}
+
+
+/* ===== NAVEGACIÓN INFERIOR PREMIUM ===== */
+body{padding-bottom:125px}
+.bottom-nav{
+  position:fixed;z-index:2000;left:50%;right:auto;bottom:18px;
+  transform:translateX(-50%);width:min(570px,calc(100% - 36px));
+  height:auto;min-height:76px;padding:9px 12px;gap:8px;
+  display:flex;align-items:center;justify-content:space-around;
+  background:rgba(25,25,23,.94);backdrop-filter:blur(22px) saturate(145%);
+  -webkit-backdrop-filter:blur(22px) saturate(145%);
+  border:1px solid rgba(255,255,255,.12);border-radius:24px;
+  box-shadow:0 18px 55px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.06);
+}
+.bottom-nav .nav-item{
+  position:relative;isolation:isolate;flex:1;min-width:0;min-height:58px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:5px;padding:7px 5px;border:0;border-radius:17px;background:transparent;
+  color:#aaa69e;font-size:11px;font-weight:800;letter-spacing:.01em;
+  cursor:pointer;transition:color .22s ease,background .22s ease,transform .22s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.bottom-nav .nav-item>i,.bottom-nav .nav-icon-wrap>i{
+  font-size:19px;line-height:1;transition:transform .22s ease;
+}
+.bottom-nav .nav-item:hover{color:#fff;background:rgba(255,255,255,.06);transform:translateY(-2px)}
+.bottom-nav .nav-item.active{
+  color:var(--orange);
+  background:linear-gradient(145deg,rgba(255,157,27,.17),rgba(255,107,22,.08));
+  box-shadow:inset 0 0 0 1px rgba(255,157,27,.17);
+}
+.bottom-nav .nav-item.active:before{
+  content:"";position:absolute;top:5px;left:50%;transform:translateX(-50%);
+  width:17px;height:3px;border-radius:99px;background:var(--orange);
+  box-shadow:0 0 12px rgba(255,157,27,.55);
+}
+.bottom-nav .nav-item.active>i{transform:translateY(-2px)}
+.bottom-nav .nav-item:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+.bottom-nav .nav-order{
+  color:#17120c!important;
+  background:linear-gradient(135deg,#ffb13b,#ff7818)!important;
+  box-shadow:0 7px 20px rgba(255,133,29,.24);
+}
+.bottom-nav .nav-order:hover{color:#17120c!important;background:linear-gradient(135deg,#ffc15c,#ff841f)!important}
+.nav-icon-wrap{position:relative;display:grid;place-items:center}
+.nav-count{
+  position:absolute;top:-10px;right:-15px;min-width:19px;height:19px;
+  display:grid;place-items:center;padding:0 4px;border-radius:99px;
+  background:#fff;color:#17120c;border:2px solid #ff9d1b;
+  font-size:10px;font-weight:900;line-height:1;
+}
+@media(max-width:680px){
+  body{padding-bottom:calc(116px + env(safe-area-inset-bottom))}
+  .bottom-nav{
+    bottom:calc(10px + env(safe-area-inset-bottom));width:calc(100% - 22px);
+    min-height:70px;height:auto;padding:7px 8px;gap:4px;border-radius:21px;
+  }
+  .bottom-nav .nav-item{min-height:54px;font-size:10px;gap:4px;padding:6px 3px;border-radius:15px}
+  .bottom-nav .nav-item>i,.bottom-nav .nav-icon-wrap>i{font-size:18px}
+  .bottom-nav .nav-item.active:before{top:4px;width:15px;height:2px}
+}
+
 </style>
 </head>
 
 <body>
 
-<header>
-<div class="logo">🍔 Burguer House</div>
+<header class="topbar">
+  <a class="brand" href="index.html">
+    <span class="brand-mark">🍔</span>
+    <span class="brand-copy"><strong>BURGUER HOUSE</strong><small>SOMOTO · SABOR QUE SE DISFRUTA</small></span>
+  </a>
+  <nav class="desktop-nav">
+    <a href="index.html">Inicio</a>
+    <a class="current" href="menu.html">Menú</a>
+    <a href="promos.html">Promociones</a>
+    <a href="pedidos.html">Mi pedido</a>
+  </nav>
+  <button class="cart-action" onclick="toggleCart()" aria-label="Ver carrito">
+    <i class="fa-solid fa-bag-shopping"></i><span>Mi carrito</span><b id="count">0</b>
+  </button>
 </header>
-
-<div class="cart">
-🛒 <span id="count">0</span>
-</div>
 <div class="hero-title">
   <img src="1.jpeg" alt="Menú Burger House">
 
   <div class="hero-text">
     <h1>Nuestro <span>Menú</span></h1>
   </div>
-</div>
 </div>
 <section class="menu">
 <div class="cards" id="menu"></div>
@@ -390,31 +862,34 @@ color:#ff9800;
 
   <div class="cards" id="bebidas"></div>
 </section>
-<nav class="bottom-nav">
 
-<button class="nav-item" onclick="location.href='index.html'">
-<i class="fa-solid fa-house"></i>
-<span>Inicio</span>
-</button>
+<div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+<aside class="cart-panel" id="cartPanel" aria-label="Resumen del carrito">
+  <div class="cart-panel-head">
+    <div><span class="section-kicker">TU SELECCIÓN</span><h2>Mi pedido</h2></div>
+    <button class="cart-close" onclick="closeCart()" aria-label="Cerrar carrito"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-panel-foot">
+    <div class="cart-total">Subtotal <strong>C$<span id="cartTotal">0</span></strong></div>
+    <a class="checkout-link" href="pedidos.html">Continuar al pedido <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+</aside>
 
-<button class="nav-item active" onclick="location.href='menu.html'">
-<i class="fa-solid fa-burger"></i>
-<span>Menú</span>
-</button>
-
-<button class="nav-item" onclick="location.href='pedidos.html'">
-<div class="icon-wrapper">
-<i class="fa-solid fa-box"></i>
-<span class="cart-badge" id="cartCount">0</span>
-</div>
-<span>Pedidos</span>
-</button>
-
-<button class="nav-item" onclick="location.href='promos.html'">
-<i class="fa-solid fa-tags"></i>
-<span>Promos</span>
-</button>
-
+<nav class="bottom-nav" aria-label="Navegación principal">
+  <button class="nav-item" type="button" data-page="index.html" onclick="location.href='index.html'">
+    <i class="fa-solid fa-house" aria-hidden="true"></i><span>Inicio</span>
+  </button>
+  <button class="nav-item active" type="button" data-page="menu.html" aria-current="page" onclick="location.href='menu.html'">
+    <i class="fa-solid fa-utensils" aria-hidden="true"></i><span>Menú</span>
+  </button>
+  <button class="nav-item nav-order" type="button" onclick="location.href='pedidos.html'" aria-label="Ver mis pedidos">
+    <span class="nav-icon-wrap"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i><b class="nav-count" id="cartCount">0</b></span>
+    <span>Pedidos</span>
+  </button>
+  <button class="nav-item" type="button" data-page="promos.html" onclick="location.href='promos.html'">
+    <i class="fa-solid fa-tags" aria-hidden="true"></i><span>Promos</span>
+  </button>
 </nav><script>const productos = [
 {
 nombre:"Doble House",
@@ -530,12 +1005,8 @@ const bandejas = [
 
 /* ================= BEBIDAS ================= */
 const bebidas = [
-{nombre:"Batido",precio:40,desc:"",img:"28.jpeg"},
 {nombre:"Coca-Cola de la pequeña",precio:25,desc:"Coca-Cola",img:"34.jpeg"},
 {nombre:"Coca-Cola de un 1LT",precio:30,desc:"Refrescante",img:"35.jpeg"},
-{nombre:"Agua Cielo",precio:25,desc:"Sabor fresa Kiwi",img:"31.jpeg"},
-{nombre:"Agua Cielo",precio:25,desc:"Sabor fresa limon",img:"32.jpeg"},
-{nombre:"Agua Cielo",precio:25,desc:"Sabor fresa Manzana",img:"33.jpeg"}
 
 ];
 
@@ -561,22 +1032,18 @@ Agregar Extras: ${p.extras.map(e=>e.nombre).join(", ")}
 }
 
 html += `
-<div class="card">
-
-<img src="${p.img}" onclick="abrirLightbox('${p.img}')">
-
+<article class="card">
+<div class="card-image">
+  <img src="${p.img}" alt="${p.nombre}" loading="lazy" onclick="abrirLightbox('${p.img}')" onerror="this.style.opacity='.15'">
+</div>
 <div class="card-body">
 <h3>${p.nombre}</h3>
 ${extrasPreview}
 <p>${p.desc}</p>
 <div class="price">C$${p.precio}</div>
 </div>
-
-<button class="add-btn" onclick="abrirExtras(${i})">
-${window.innerWidth<=768?"+":"Agregar"}
-</button>
-
-</div>`;
+<button class="add-btn" onclick="abrirExtras(${i})"><i class="fa-solid fa-plus"></i> Agregar al carrito</button>
+</article>`;
 });
 
 document.getElementById("menu").innerHTML = html;
@@ -588,21 +1055,17 @@ let html = "";
 
 bandejas.forEach((p,i)=>{
 html += `
-<div class="card">
-
-<img src="${p.img}" onclick="abrirLightbox('${p.img}')">
-
+<article class="card">
+<div class="card-image">
+  <img src="${p.img}" alt="${p.nombre}" loading="lazy" onclick="abrirLightbox('${p.img}')" onerror="this.style.opacity='.15'">
+</div>
 <div class="card-body">
 <h3>${p.nombre}</h3>
 <p>${p.desc}</p>
 <div class="price">C$${p.precio}</div>
 </div>
-
-<button class="add-btn" onclick="agregarBandeja(${i})">
-${window.innerWidth<=768?"+":"Agregar"}
-</button>
-
-</div>`;
+<button class="add-btn" onclick="agregarBandeja(${i})"><i class="fa-solid fa-plus"></i> Agregar al carrito</button>
+</article>`;
 });
 
 document.getElementById("bandejas").innerHTML = html;
@@ -614,21 +1077,17 @@ let html = "";
 
 bebidas.forEach((p,i)=>{
 html += `
-<div class="card">
-
-<img src="${p.img}" onclick="abrirLightbox('${p.img}')">
-
+<article class="card">
+<div class="card-image">
+  <img src="${p.img}" alt="${p.nombre}" loading="lazy" onclick="abrirLightbox('${p.img}')" onerror="this.style.opacity='.15'">
+</div>
 <div class="card-body">
 <h3>${p.nombre}</h3>
 <p>${p.desc}</p>
 <div class="price">C$${p.precio}</div>
 </div>
-
-<button class="add-btn" onclick="agregarBebida(${i})">
-${window.innerWidth<=768?"+":"Agregar"}
-</button>
-
-</div>`;
+<button class="add-btn" onclick="agregarBebida(${i})"><i class="fa-solid fa-plus"></i> Agregar al carrito</button>
+</article>`;
 });
 
 document.getElementById("bebidas").innerHTML = html;
@@ -780,16 +1239,42 @@ mostrarToast("✔ Bandeja agregada");
 
 /* ================= UPDATE ================= */
 function update(){
-let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+  let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+  let cantidad = carrito.reduce((n,p)=>n+(Number(p.qty)||1),0);
+  document.getElementById("count").innerText=cantidad;
+  let nav=document.getElementById("cartCount");
+  if(nav) nav.innerText=cantidad;
 
-let total=0;
-carrito.forEach(p=>total+=p.qty);
-
-document.getElementById("count").innerText=total;
-
-let nav=document.getElementById("cartCount");
-if(nav) nav.innerText=total;
+  const list=document.getElementById("cartItems");
+  const totalEl=document.getElementById("cartTotal");
+  if(!list || !totalEl) return;
+  let suma=0;
+  if(!carrito.length){
+    list.innerHTML='<div class="cart-empty"><i class="fa-solid fa-bag-shopping"></i><strong>Tu carrito está vacío</strong><span>Agrega algo rico desde el menú.</span></div>';
+  }else{
+    list.innerHTML=carrito.map(p=>{
+      const q=Number(p.qty)||1, price=Number(p.precio)||0;
+      suma+=price*q;
+      const extras=(p.extras||[]).map(e=>e.nombre).filter(Boolean).join(", ");
+      return `<div class="cart-line"><div><strong>${p.nombre}</strong><small>${q} × C$${price.toLocaleString("es-NI")}${extras?" · "+extras:""}</small></div><b>C$${(q*price).toLocaleString("es-NI")}</b></div>`;
+    }).join("");
+  }
+  totalEl.innerText=suma.toLocaleString("es-NI");
 }
+function toggleCart(){
+  const panel=document.getElementById("cartPanel");
+  const opening=!panel.classList.contains("open");
+  panel.classList.toggle("open",opening);
+  document.getElementById("cartOverlay").classList.toggle("show",opening);
+  document.body.classList.toggle("cart-open",opening);
+  if(opening) update();
+}
+function closeCart(){
+  document.getElementById("cartPanel").classList.remove("open");
+  document.getElementById("cartOverlay").classList.remove("show");
+  document.body.classList.remove("cart-open");
+}
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){cerrarLightbox();cerrarExtras();closeCart();}});
 
 /* ================= TOAST ================= */
 function mostrarToast(msg){
@@ -816,6 +1301,17 @@ render();
 renderBandejas();
 renderBebidas();
 update();
+
+// Mantener resaltada la sección correspondiente a la página actual.
+(() => {
+  const currentPage = (location.pathname.split("/").pop() || "index.html").toLowerCase();
+  document.querySelectorAll(".bottom-nav [data-page]").forEach(item => {
+    const active = item.dataset.page.toLowerCase() === currentPage;
+    item.classList.toggle("active", active);
+    if(active) item.setAttribute("aria-current", "page");
+    else item.removeAttribute("aria-current");
+  });
+})();
 </script>
 </body>
 </html>

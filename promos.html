@@ -6,7 +6,7 @@
 
 <title>Promos - Burguer House</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-TF5LKFXGJZ"></script>
@@ -279,6 +279,136 @@ nav a:hover{
 color:#ff9800;
 }
 
+/* ===== PROMOCIONES · IDENTIDAD BURGUER HOUSE ===== */
+:root{--bg:#10100f;--surface:#191917;--surface2:#22221f;--text:#f7f4ee;--muted:#aaa69e;--orange:#ff9d1b;--orange2:#ff6b16;--line:rgba(255,255,255,.09)}
+*{font-family:'DM Sans',sans-serif}
+html{background:#10100f;color-scheme:dark} body{background:#10100f;color:#f7f4ee;padding-bottom:90px;background-image:radial-gradient(ellipse at 15% 0%,rgba(255,157,27,.09),transparent 34%)}
+.topbar{height:78px;padding:0 clamp(18px,5vw,76px);display:flex;justify-content:space-between;align-items:center;gap:22px;position:sticky;top:0;z-index:1000;background:rgba(16,16,15,.9);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;color:var(--text);text-decoration:none}
+.brand-mark{width:43px;height:43px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,var(--orange),var(--orange2));font-size:22px}
+.brand-copy{display:flex;flex-direction:column;gap:2px}.brand-copy strong{font-family:'Oswald',sans-serif;letter-spacing:1px;font-size:19px}.brand-copy small{font-size:9px;letter-spacing:1.2px;color:var(--muted)}
+.desktop-nav{display:flex;gap:30px;align-items:center}.desktop-nav a{color:var(--muted);text-decoration:none;font-size:13px;font-weight:700;transition:.2s}.desktop-nav a:hover,.desktop-nav a.current{color:var(--orange)}
+.cart-action{display:flex;align-items:center;gap:9px;border:1px solid rgba(255,157,27,.35);background:rgba(255,157,27,.09);color:var(--orange);border-radius:12px;padding:11px 14px;font-size:12px;font-weight:800;cursor:pointer}.cart-action b{background:var(--orange);color:#17120b;border-radius:30px;min-width:21px;height:21px;display:grid;place-items:center;font-size:10px}
+main{max-width:1440px;margin:auto}
+.promo-hero{margin:32px clamp(16px,5vw,72px) 62px;min-height:370px;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:linear-gradient(110deg,#1d1b17,#151513 62%,#20170e);display:grid;grid-template-columns:1.05fr .95fr;position:relative}
+.promo-copy{padding:clamp(30px,5vw,68px);align-self:center;position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--orange);font-size:10px;font-weight:900;letter-spacing:2px}.eyebrow span{width:7px;height:7px;border-radius:50%;background:var(--orange);box-shadow:0 0 12px rgba(255,157,27,.7)}
+.promo-copy h1{font-family:'Oswald',sans-serif;font-size:clamp(43px,6vw,76px);line-height:.99;letter-spacing:.2px;margin:18px 0;text-transform:uppercase}.promo-copy h1 em{font-family:'Oswald',sans-serif;font-style:normal;color:var(--orange)}
+.promo-copy p{max-width:430px;color:var(--muted);font-size:14px;line-height:1.7;margin-bottom:24px}
+.hero-link{display:inline-flex;align-items:center;gap:12px;color:#17120b;background:linear-gradient(135deg,var(--orange),var(--orange2));text-decoration:none;padding:13px 18px;border-radius:11px;font-size:12px;font-weight:900}
+.promo-visual{position:relative;min-height:330px;overflow:hidden}.promo-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#1b1915 0%,transparent 48%),linear-gradient(0deg,rgba(0,0,0,.55),transparent 45%);pointer-events:none}
+.promo-visual img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center;filter:saturate(1.08)}
+.visual-stamp{position:absolute;right:9%;top:12%;z-index:1;width:95px;height:95px;border-radius:50%;background:var(--orange);color:#17120b;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(10deg);box-shadow:0 10px 30px #0005}.visual-stamp strong{font-family:'Oswald',sans-serif;font-size:30px;line-height:1}.visual-stamp span{text-align:center;font-size:7px;font-weight:900;letter-spacing:1px;margin-top:4px}
+.visual-caption{position:absolute;z-index:1;bottom:24px;right:28px;display:flex;flex-direction:column;text-align:right;gap:3px}.visual-caption span{font-size:9px;letter-spacing:2px;color:#fff9}.visual-caption strong{font-family:'Oswald',sans-serif;font-size:18px;letter-spacing:1px}
+.promo-section{padding:0 clamp(16px,5vw,72px) 70px}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:20px;gap:16px}
+.section-title{text-align:left;margin:8px 0 0;font-family:'Oswald',sans-serif;font-size:clamp(30px,4vw,43px);text-transform:uppercase}.section-title em{font-family:'Oswald',sans-serif;color:var(--orange);font-style:normal}
+.promo-count{color:var(--muted);font-size:11px;border:1px solid var(--line);border-radius:30px;padding:8px 12px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:0}
+.card{background:linear-gradient(145deg,#1c1c19,#151513);border:1px solid var(--line);border-radius:18px;overflow:hidden;position:relative;transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-5px);border-color:rgba(255,157,27,.35);box-shadow:0 16px 35px #0005}
+.card-image{height:220px;position:relative;overflow:hidden;background:linear-gradient(135deg,#29251e,#141311)}
+.card-image img{display:block;width:100%;height:100%;object-fit:cover;cursor:zoom-in;transition:transform .5s}
+.card:hover .card-image img{transform:scale(1.05)}
+.discount{position:absolute;top:13px;left:13px;background:var(--orange);color:#17120b;padding:7px 10px;border-radius:8px;font-size:9px;font-weight:900;letter-spacing:.7px}
+.card-image{position:relative}
+.card .zoom-btn{
+  position:absolute;
+  right:12px;
+  bottom:12px;
+  z-index:3;
+  display:grid;
+  place-items:center;
+  width:38px;
+  min-width:38px;
+  height:38px;
+  padding:0;
+  margin:0;
+  border:1px solid rgba(255,255,255,.35);
+  border-radius:11px;
+  background:rgba(15,15,15,.72);
+  color:#fff;
+  font-size:14px;
+  line-height:1;
+  cursor:pointer;
+  backdrop-filter:blur(9px);
+  box-shadow:0 4px 14px rgba(0,0,0,.3);
+}
+.card .zoom-btn:hover{
+  background:var(--orange);
+  color:#17120b;
+  transform:translateY(-2px);
+}
+.card .zoom-btn i{pointer-events:none}
+
+.card-body{padding:17px}
+.card-kicker{font-size:9px;letter-spacing:1.4px;color:var(--muted);font-weight:800}
+.card-body h3{font-family:'Oswald',sans-serif;font-size:23px;text-transform:uppercase;margin:6px 0 16px;letter-spacing:.2px}
+.card-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.price{color:var(--orange);font-size:21px;font-weight:900;margin:0}
+.add-btn{display:flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--orange),var(--orange2));color:#17120b;border:0;border-radius:10px;padding:11px 14px;font-size:11px;font-weight:900;cursor:pointer;transition:.2s}.add-btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.bottom-nav{background:rgba(18,18,16,.95);backdrop-filter:blur(18px);border-top:1px solid var(--line)}
+.nav-item{color:#858078}.nav-item.active,.nav-item:hover{color:var(--orange)}.cart-badge{background:var(--orange);color:#17120b}
+#lightbox{background:rgba(0,0,0,.92);backdrop-filter:blur(10px)}#lightbox img{max-width:min(92vw,1000px);max-height:86vh;object-fit:contain}
+.cart-overlay{position:fixed;inset:0;background:rgba(0,0,0,.55);backdrop-filter:blur(3px);z-index:1998;opacity:0;visibility:hidden;transition:.25s}.cart-overlay.show{opacity:1;visibility:visible}
+.panel{display:flex;flex-direction:column;position:fixed;top:0;right:0;width:min(410px,92vw);height:100dvh;max-height:none;border:0;border-left:1px solid var(--line);border-radius:0;padding:24px;background:#171715;z-index:1999;transform:translateX(105%);visibility:hidden;transition:transform .3s ease,visibility .3s;box-shadow:-20px 0 60px #0007}
+.panel.open{transform:translateX(0);visibility:visible}
+.panel-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.panel-head h3{font-family:'Oswald',sans-serif;font-size:28px;text-transform:uppercase;margin-top:5px}
+.panel-close{width:36px;height:36px;border:1px solid var(--line);background:#22221f;color:white;border-radius:10px;cursor:pointer;font-size:16px}
+.panel-items{flex:1;overflow:auto;padding:15px 0}
+.panel-row{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-size:12px}.panel-row div{display:flex;flex-direction:column;gap:5px}.panel-row strong{font-size:13px}.panel-row small{color:var(--muted)}.panel-row b{color:var(--orange);white-space:nowrap}
+.panel-empty{height:100%;min-height:220px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;color:var(--muted)}.panel-empty i{font-size:34px;color:var(--orange)}.panel-empty strong{color:var(--text)}.panel-empty span{font-size:12px}.panel-empty a{color:var(--orange);font-size:12px;font-weight:800;text-decoration:none;margin-top:5px}
+.panel-foot{border-top:1px solid var(--line);padding-top:18px}.panel-total{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;margin-bottom:16px}.panel-total strong{color:var(--orange);font-size:19px}
+.checkout-link{display:flex;justify-content:center;align-items:center;gap:12px;padding:15px;border-radius:11px;background:linear-gradient(135deg,var(--orange),var(--orange2));color:#17120b;text-decoration:none;font-size:12px;font-weight:900}
+body.cart-open{overflow:hidden}
+@media(max-width:950px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.promo-hero{grid-template-columns:1fr .8fr}.desktop-nav{gap:16px}}
+@media(max-width:680px){
+ .topbar{height:68px;padding:0 15px}.brand-mark{width:38px;height:38px}.brand-copy strong{font-size:16px}.brand-copy small{font-size:8px}.desktop-nav{display:none}.cart-action{padding:10px 11px}.cart-action span{display:none}
+ .promo-hero{margin:16px 14px 38px;grid-template-columns:1fr;min-height:0}.promo-copy{padding:30px 24px 25px}.promo-copy h1{font-size:49px}.promo-copy p{font-size:12px}.promo-visual{min-height:210px}.visual-stamp{width:72px;height:72px;right:8%;top:10%}.visual-stamp strong{font-size:23px}.visual-caption{bottom:15px;right:17px}
+ .promo-section{padding:0 14px 45px}.section-head{align-items:flex-end}.section-title{font-size:31px}.promo-count{font-size:9px;padding:7px 9px;white-space:nowrap}
+ .cards{grid-template-columns:1fr;gap:14px}.card-image{height:230px}.card-body{padding:15px}
+ .bottom-nav{height:70px}.panel{padding:19px}
+}
+@media(min-width:681px) and (max-width:950px){.card-image{height:190px}}
+
+/* ===== NAVEGACION PREMIUM COMPARTIDA ===== */
+.bottom-nav.premium-nav{
+  position:fixed;z-index:1500;left:50%;bottom:max(16px,env(safe-area-inset-bottom));
+  transform:translateX(-50%);width:min(560px,calc(100% - 28px));height:76px;
+  padding:8px 12px;display:flex;align-items:center;justify-content:space-around;gap:5px;
+  border:1px solid rgba(255,255,255,.12);border-radius:23px;
+  background:rgba(23,23,21,.91);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);
+  box-shadow:0 14px 45px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.06);
+}
+.premium-nav .nav-item{
+  position:relative;flex:1;min-width:0;height:58px;padding:5px 3px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
+  border:0;border-radius:15px;background:transparent;color:#928d84;
+  font:700 10px 'DM Sans',sans-serif;letter-spacing:.15px;cursor:pointer;
+  transition:color .2s,background .2s,transform .2s;
+}
+.premium-nav .nav-icon{position:relative;width:28px;height:25px;display:grid;place-items:center}
+.premium-nav .nav-icon i{font-size:18px;transition:transform .2s}
+.premium-nav .nav-item.active{color:var(--orange);background:rgba(255,157,27,.09)}
+.premium-nav .nav-item.active .nav-icon i{transform:translateY(-1px)}
+.premium-nav .nav-item:active{transform:scale(.94)}
+.premium-nav .nav-order .nav-icon{width:43px;height:43px;border-radius:14px;background:linear-gradient(135deg,var(--orange),var(--orange2));color:#17120b;box-shadow:0 7px 20px rgba(255,130,20,.28)}
+.premium-nav .nav-order .nav-icon i{font-size:18px}
+.premium-nav .nav-order{color:#d8d1c7}
+.premium-nav .nav-order.active{background:transparent;color:var(--orange)}
+.premium-nav .nav-order.active .nav-icon{color:#17120b}
+.premium-nav .cart-badge{position:absolute;top:-6px;right:-8px;min-width:18px;height:18px;padding:0 5px;display:grid;place-items:center;border:2px solid #191917;border-radius:20px;background:#fff;color:#17120b;font-size:9px;font-weight:900}
+body{padding-bottom:118px}
+@media(min-width:681px){
+ .premium-nav{bottom:22px}
+}
+@media(max-width:680px){
+ .bottom-nav.premium-nav{bottom:max(10px,env(safe-area-inset-bottom));height:72px;width:calc(100% - 24px);padding:7px 8px;border-radius:21px}
+ .premium-nav .nav-item{height:56px;font-size:9px}
+ body{padding-bottom:110px}
+}
+
 </style>
 </head>
 
@@ -289,51 +419,67 @@ color:#ff9800;
 <img id="lightboxImg">
 </div>
 
-<header>
-<div class="logo">🍔 Burguer House</div>
+<header class="topbar">
+  <a class="brand" href="index.html">
+    <span class="brand-mark">🍔</span>
+    <span class="brand-copy"><strong>BURGUER HOUSE</strong><small>SOMOTO · SABOR QUE SE DISFRUTA</small></span>
+  </a>
+  <nav class="desktop-nav">
+    <a href="index.html">Inicio</a>
+    <a href="menu.html">Menú</a>
+    <a class="current" href="promos.html">Promociones</a>
+    <a href="pedidos.html">Mi pedido</a>
+  </nav>
+  <button class="cart-action" onclick="toggleCart()" aria-label="Ver carrito">
+    <i class="fa-solid fa-bag-shopping"></i><span>Mi carrito</span><b id="count">0</b>
+  </button>
 </header>
 
-<div class="cart" onclick="toggleCart()">
-🛒 <span id="count">0</span>
-</div>
+<main>
+  <section class="promo-hero">
+    <div class="promo-copy">
+      <span class="eyebrow"><span></span> SABOR A PRECIO ESPECIAL</span>
+      <h1>OFERTAS QUE<br><em>SE DISFRUTAN.</em></h1>
+      <p>Encuentra tus favoritos y aprovecha nuestras promociones. Tu próximo antojo está aquí.</p>
+      <a class="hero-link" href="#promos">Ver promociones <i class="fa-solid fa-arrow-down"></i></a>
+    </div>
+    <div class="promo-visual">
+      <img src="24.jpeg" alt="Combo especial Burguer House" onerror="this.style.display='none'">
+      <div class="visual-stamp"><strong>BH</strong><span>BUEN SABOR<br>BUEN PRECIO</span></div>
+      <div class="visual-caption"><span>BURGuer HOUSE</span><strong>HECHO PARA DISFRUTAR</strong></div>
+    </div>
+  </section>
 
-<div class="panel" id="panel">
-<h3>Mi Pedido</h3>
-<div id="pedido"></div>
-<h3>Total: $<span id="total">0</span></h3>
-<button onclick="confirmar()">Confirmar</button>
-</div>
+  <section class="promo-section" id="promos">
+    <div class="section-head">
+      <div><span class="eyebrow"><span></span> ELIGE TU FAVORITA</span><h2 class="section-title">Nuestras <em>promociones</em></h2></div>
+      <span class="promo-count" id="promoCount">9 promociones</span>
+    </div>
+    <div class="cards" id="cards"></div>
+  </section>
+</main>
 
-<h2 class="section-title">🔥 <span class="orange">Promociones</span></h2>
-
-<div class="cards" id="cards"></div>
+<div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+<aside class="panel" id="panel" aria-label="Resumen del carrito">
+  <div class="panel-head"><div><span class="eyebrow"><span></span> TU SELECCIÓN</span><h3>Mi pedido</h3></div><button class="panel-close" onclick="closeCart()" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button></div>
+  <div id="pedido" class="panel-items"></div>
+  <div class="panel-foot"><div class="panel-total">Subtotal <strong>C$<span id="total">0</span></strong></div><a class="checkout-link" href="pedidos.html">Continuar al pedido <i class="fa-solid fa-arrow-right"></i></a></div>
+</aside>
 
 <!-- NAV -->
-<nav class="bottom-nav">
-
-<button class="nav-item" onclick="location.href='index.html'">
-<i class="fa-solid fa-house"></i>
-<span>Inicio</span>
-</button>
-
-<button class="nav-item" onclick="location.href='menu.html'">
-<i class="fa-solid fa-burger"></i>
-<span>Menú</span>
-</button>
-
-<button class="nav-item" onclick="location.href='pedidos.html'">
-<div class="icon-wrapper">
-<i class="fa-solid fa-box"></i>
-<span class="cart-badge" id="cartCount">0</span>
-</div>
-<span>Pedidos</span>
-</button>
-
-<button class="nav-item active" onclick="location.href='promos.html'">
-<i class="fa-solid fa-tags"></i>
-<span>Promos</span>
-</button>
-
+<nav class="bottom-nav premium-nav" aria-label="Navegación principal">
+  <button class="nav-item" data-page="inicio" onclick="location.href='index.html'">
+    <span class="nav-icon"><i class="fa-solid fa-house"></i></span><span>Inicio</span>
+  </button>
+  <button class="nav-item" data-page="menu" onclick="location.href='menu.html'">
+    <span class="nav-icon"><i class="fa-solid fa-burger"></i></span><span>Menú</span>
+  </button>
+  <button class="nav-item nav-order" data-page="pedidos" onclick="location.href='pedidos.html'">
+    <span class="nav-icon"><i class="fa-solid fa-bag-shopping"></i><b class="cart-badge" id="cartCount">0</b></span><span>Pedidos</span>
+  </button>
+  <button class="nav-item active" data-page="promos" onclick="location.href='promos.html'">
+    <span class="nav-icon"><i class="fa-solid fa-tags"></i></span><span>Promos</span>
+  </button>
 </nav>
 
 <script>
@@ -355,32 +501,36 @@ const promos = [
 let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
 
 function render(){
-let html="";
-promos.forEach((p,i)=>{
-html+=`
-<div class="card">
-<img src="${p.img}" onclick="verImagen('${p.img}')">
-<div class="card-body">
-<h3>${p.nombre}</h3>
-<div class="price">C$${p.precio}</div>
-<button onclick="agregar(${i})">Agregar</button>
-</div>
-</div>`;
-});
-
-document.getElementById("cards").innerHTML=html;
-updateCount();
+  let html="";
+  promos.forEach((p,i)=>{
+    html+=`
+      <article class="card">
+        <div class="card-image">
+          <img src="${p.img}" alt="${p.nombre}" loading="lazy" onclick="verImagen('${p.img}')" onerror="this.parentElement.classList.add('image-fallback');this.style.display='none'">
+          <span class="discount"><i class="fa-solid fa-fire"></i> PRECIO ESPECIAL</span>
+          <button class="zoom-btn" onclick="verImagen('${p.img}')" aria-label="Ampliar imagen"><i class="fa-solid fa-expand"></i></button>
+        </div>
+        <div class="card-body">
+          <span class="card-kicker">PROMOCIÓN BURGUER HOUSE</span>
+          <h3>${p.nombre}</h3>
+          <div class="card-bottom"><div class="price">C$${Number(p.precio).toLocaleString("es-NI")}</div><button class="add-btn" onclick="agregar(${i})"><i class="fa-solid fa-plus"></i> Agregar</button></div>
+        </div>
+      </article>`;
+  });
+  document.getElementById("cards").innerHTML=html;
+  document.getElementById("promoCount").textContent=promos.length+" promociones";
+  updateCount();
 }
 
 /* LIGHTBOX */
 function verImagen(img){
-document.getElementById("lightboxImg").src = img;
-document.getElementById("lightbox").style.display = "flex";
+  document.getElementById("lightboxImg").src = img;
+  document.getElementById("lightbox").style.display = "flex";
 }
-
 function cerrarLightbox(){
-document.getElementById("lightbox").style.display = "none";
+  document.getElementById("lightbox").style.display = "none";
 }
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){cerrarLightbox();closeCart();}});
 
 /* AGREGAR */
 function agregar(i){
@@ -410,18 +560,24 @@ toast("✔ Promo agregada");
 
 /* CONTADOR */
 function updateCount(){
-
-let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
-let total = 0;
-
-carrito.forEach(p=> total += p.qty || 1);
-
-document.getElementById("count").innerText = total;
-
-let nav = document.getElementById("cartCount");
-if(nav) nav.innerText = total;
+  let carritoActual=JSON.parse(localStorage.getItem("carrito")) || [];
+  let total=carritoActual.reduce((n,p)=>n+(Number(p.qty)||1),0);
+  document.getElementById("count").innerText=total;
+  let nav=document.getElementById("cartCount");
+  if(nav) nav.innerText=total;
+  let pedido=document.getElementById("pedido");
+  let suma=0;
+  if(!carritoActual.length){
+    pedido.innerHTML='<div class="panel-empty"><i class="fa-solid fa-bag-shopping"></i><strong>Tu carrito está vacío</strong><span>Agrega algo rico desde el menú.</span><a href="menu.html">Explorar menú</a></div>';
+  }else{
+    pedido.innerHTML=carritoActual.map(p=>{
+      const q=Number(p.qty)||1, price=Number(p.precio)||0;
+      suma+=price*q;
+      return `<div class="panel-row"><div><strong>${p.nombre}</strong><small>${q} × C$${price.toLocaleString("es-NI")}</small></div><b>C$${(q*price).toLocaleString("es-NI")}</b></div>`;
+    }).join("");
+  }
+  document.getElementById("total").innerText=suma.toLocaleString("es-NI");
 }
-
 /* TOAST */
 function toast(msg){
 let t=document.createElement("div");
@@ -443,15 +599,17 @@ setTimeout(()=>t.remove(),1500);
 
 /* CART */
 function toggleCart(){
-let p=document.getElementById("panel");
-p.style.display = p.style.display==="block" ? "none":"block";
+  const panel=document.getElementById("panel");
+  const opening=!panel.classList.contains("open");
+  panel.classList.toggle("open",opening);
+  document.getElementById("cartOverlay").classList.toggle("show",opening);
+  document.body.classList.toggle("cart-open",opening);
+  if(opening) updateCount();
 }
-
-function confirmar(){
-alert("Pedido confirmado 🍔🔥");
-carrito=[];
-localStorage.removeItem("carrito");
-updateCount();
+function closeCart(){
+  document.getElementById("panel").classList.remove("open");
+  document.getElementById("cartOverlay").classList.remove("show");
+  document.body.classList.remove("cart-open");
 }
 
 render();
