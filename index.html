@@ -441,9 +441,86 @@
     }
 
   </style>
+
+  <style>
+    /* Pantalla de mantenimiento: oculta por completo la web mientras esté activa. */
+    html.modo-mantenimiento, html.modo-mantenimiento body {
+      min-height: 100%; background: #10100f !important;
+    }
+    html.modo-mantenimiento body > :not(#maintenanceScreen) {
+      display: none !important;
+    }
+    #maintenanceScreen {
+      display: none;
+      min-height: 100svh;
+      padding: 28px;
+      color: #f7f4ee;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(255,157,27,.16), transparent 48%),
+        #10100f;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-family: "DM Sans", sans-serif;
+    }
+    html.modo-mantenimiento #maintenanceScreen { display: flex; }
+    .maintenance-card { width: min(100%, 560px); }
+    .maintenance-logo {
+      width: 76px; height: 76px; margin: 0 auto 25px;
+      display: grid; place-items: center; border-radius: 24px;
+      color: #17120c; font-size: 2rem;
+      background: linear-gradient(145deg,#ffb33b,#ff6b16);
+      box-shadow: 0 12px 40px #ff8c1838;
+    }
+    .maintenance-kicker {
+      color: #ff9d1b; font-size: .75rem; font-weight: 900;
+      letter-spacing: .2em; text-transform: uppercase;
+    }
+    .maintenance-card h1 {
+      margin: 13px 0; font-family: Oswald,sans-serif;
+      font-size: clamp(2.7rem,9vw,4.6rem); line-height: 1;
+      text-transform: uppercase;
+    }
+    .maintenance-card p {
+      max-width: 430px; margin: 0 auto; color: #aaa69e;
+      font-size: 1rem; line-height: 1.8;
+    }
+    .maintenance-line {
+      width: 58px; height: 3px; margin: 28px auto;
+      border-radius: 5px; background: #ff9d1b;
+    }
+    .maintenance-footer {
+      color: #77736c; font-size: .75rem; letter-spacing: .08em;
+    }
+  </style>
+  <script>
+    /*
+      CONTROL DE MANTENIMIENTO
+      true  = la aplicación queda bloqueada y solo muestra el aviso.
+      false = la aplicación vuelve a funcionar normalmente.
+      Cambia este valor y publica/sube nuevamente index.html.
+    */
+    const MODO_MANTENIMIENTO = true;
+    if (MODO_MANTENIMIENTO) {
+      document.documentElement.classList.add("modo-mantenimiento");
+    }
+  </script>
+
 </head>
 
 <body>
+
+  <section id="maintenanceScreen" role="status" aria-live="polite">
+    <div class="maintenance-card">
+      <div class="maintenance-logo"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i></div>
+      <div class="maintenance-kicker">Burguer House · Somoto</div>
+      <h1>Estamos<br><span style="color:#ff9d1b">mejorando</span></h1>
+      <p>En estos momentos estamos realizando tareas de mantenimiento para ofrecerte una mejor experiencia. Muy pronto estaremos de vuelta.</p>
+      <div class="maintenance-line"></div>
+      <div class="maintenance-footer">GRACIAS POR TU PACIENCIA</div>
+    </div>
+  </section>
+
 
   <div class="welcome-screen" id="welcomeScreen" role="status" aria-label="Bienvenido a Burguer House">
     <div class="welcome-content">
